@@ -1,1 +1,1 @@
-Welcome to the Redzone wiki!
+The wiki is used to store reference information about Redzone and the SPC.
