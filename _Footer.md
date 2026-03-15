@@ -1,0 +1,2 @@
+> [!IMPORTANT]
+Redzone is neither endorsed by nor affiliated with the National Weather Service or any other United States federal government organization. Redzone is a hobbyist project and makes no guarantees regarding future support and service uptime & reliability.
